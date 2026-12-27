@@ -1,0 +1,120 @@
+{
+  "work_email": {
+    "label": "Find verified work email",
+    "columns": 1,
+    "needs": [
+      "name",
+      "company_or_domain"
+    ],
+    "found": [
+      60,
+      70
+    ],
+    "fits": [
+      "Emails"
+    ]
+  },
+  "mobile": {
+    "label": "Find mobile number",
+    "columns": 1,
+    "needs": [
+      "name",
+      "company_or_domain"
+    ],
+    "found": [
+      35,
+      50
+    ],
+    "fits": [
+      "Phones"
+    ]
+  },
+  "linkedin": {
+    "label": "Find LinkedIn profile",
+    "columns": 1,
+    "needs": [
+      "name",
+      "company_or_domain"
+    ],
+    "found": [
+      70,
+      85
+    ],
+    "fits": [
+      "Emails",
+      "Company info"
+    ]
+  },
+  "decision_maker_email": {
+    "label": "Find decision-maker + email",
+    "columns": 2,
+    "needs": [
+      "company_or_domain"
+    ],
+    "found": [
+      45,
+      60
+    ],
+    "fits": [
+      "Emails"
+    ]
+  },
+  "business_phone": {
+    "label": "Find business phone",
+    "columns": 1,
+    "needs": [
+      "business"
+    ],
+    "found": [
+      60,
+      75
+    ],
+    "fits": [
+      "Phones"
+    ]
+  },
+  "website": {
+    "label": "Find company website",
+    "columns": 1,
+    "needs": [
+      "business"
+    ],
+    "found": [
+      55,
+      70
+    ],
+    "fits": [
+      "Company info"
+    ]
+  },
+  "firmographics": {
+    "label": "Add company size and industry",
+    "columns": 2,
+    "needs": [
+      "company_or_domain"
+    ],
+    "found": [
+      75,
+      90
+    ],
+    "fits": [
+      "Company info"
+    ]
+  },
+  "crm_fill": {
+    "label": "Fill missing CRM fields (email, title, size)",
+    "columns": 3,
+    "needs": [
+      "name",
+      "company_or_domain"
+    ],
+    "found": [
+      55,
+      70
+    ],
+    "fits": [
+      "Emails",
+      "Company info"
+    ]
+  }
+}
