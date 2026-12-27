@@ -1,4 +1,4 @@
-# Bitscale · Guided first run (mock-up)
+# Guided first run: concept mock-up for Bitscale
 
 A clickable mock-up of the recommendation in my Bitscale × Stepsmart product challenge deck:
 **a guided, credit-visible first run for every new trial user.**
@@ -6,6 +6,7 @@ A clickable mock-up of the recommendation in my Bitscale × Stepsmart product ch
 When rows land in a new grid, the user sees one recommended enrichment (plus 2 alternatives),
 10 rows are pre-selected, and the credit cost and expected found rate are shown before the click.
 
+> Layout is inspired by a grid-based GTM tool; this is a concept, not the real product.
 > All data in this repo is fictional (`.example` domains, `+91-000-…` numbers). Enrichment results are simulated.
 > Nothing here describes real Bitscale performance.
 
@@ -27,6 +28,7 @@ When rows land in a new grid, the user sees one recommended enrichment (plus 2 a
 | `data/recipes.json` | The curated recipe list (label, columns, inputs needed, typical found rate) |
 | `data/sample_*.csv` | Fictional sample lists for each start method |
 | `data/all_tools.csv` | 115 placeholder tool names for the "today" contrast |
+| `.streamlit/config.toml` | Light theme (optional; the app runs without it) |
 
 ## Run locally
 ```bash
